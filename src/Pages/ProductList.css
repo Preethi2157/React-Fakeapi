@@ -1,0 +1,193 @@
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 30px;
+  flex-wrap: wrap;
+  background-color: #fafafa;
+  font-family: 'Georgia', serif;
+}
+
+
+.product-section {
+  flex: 2;
+}
+
+.product-section h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-bottom: 30px;
+}
+
+
+.Product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 2fr));
+  gap: 30px;
+  padding: 10px;
+}
+
+
+.product-id {
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-id:hover {
+  transform: scale(1.02);
+}
+
+
+.product-img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Title & price */
+.product-title {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+  margin-top: 12px;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* Add to cart button */
+.add-to-cart {
+  background-color: #000;
+  color: #fff;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #444;
+}
+
+/* Cart section */
+.cart-section {
+
+  flex: 1;
+  padding: 20px;
+  border-left: 2px solid #ddd;
+  background-color: #fdfdfd;
+  min-width: 250px;
+  max-width: 300px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.cart-section h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.logout-btn {
+  background-color: #0056b3;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.logout-btn:hover {
+  background-color: #004494;
+}
+
+/* Cart list */
+.cart-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-section li {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #ccc;
+}
+
+/* Cart image */
+.cart-image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+
+.cart-btn {
+  margin-left: 10px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-btn:hover {
+  background-color: #c82333;
+}
+
+
+.cart-total {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #222;
+}
+
+.order-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.order-btn:hover {
+  background-color: #218838;
+}
+.cart-text{
+  font-weight: bold;
+  text-align: center;
+}
+
+.return-button{
+  max-width: 15%;
+  max-height: fit-content;
+  border-radius: 20px;
+  text-align: center;
+  align-items: center;
+  display: block;
+  justify-self:center;
+  padding: 10px;
+  margin: 10px;
+  font-size: large;
+  font-weight: bold;
+}
